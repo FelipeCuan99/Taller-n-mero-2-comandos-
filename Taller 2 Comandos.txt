@@ -1,0 +1,40 @@
+$ pwd
+/home/usuario
+
+$ ls
+Documentos  Descargas  Imágenes  Música  Videos
+
+$ mkdir practicas_linux
+
+$ cd practicas_linux
+
+$ touch archivo1.txt
+
+$ ls -l
+total 0
+-rw-r--r-- 1 usuario usuario 0 oct  1 10:30 archivo1.txt
+
+$ cp archivo1.txt archivo2.txt
+
+$ mv archivo2.txt documentos.txt
+
+$ ls -l
+total 0
+-rw-r--r-- 1 usuario usuario 0 oct  1 10:30 archivo1.txt
+-rw-r--r-- 1 usuario usuario 0 oct  1 10:30 documentos.txt
+
+$ rm documentos.txt
+
+$ ls -l
+total 0
+-rw-r--r-- 1 usuario usuario 0 oct  1 10:30 archivo1.txt
+
+$ cd ..
+
+$ rm -r practicas_linux
+
+$ ls
+Documentos  Descargas  Imágenes  Música  Videos 
+
+
+El proposito de los comandos y las ventajas que tienen la finalidad de los comandos ejecutados en la terminal es aprender a movernos por el sistema de archivos, crear, copiar, renombrar y eliminar archivos y carpetas. Usar la terminal es más rápido y eficiente que la interfaz gráfica, además permite automatizar procesos y trabajar de forma remota. Para tareas repetitivas se pueden utilizar scripts en Bash, el planificador cron o bucles como for y while, lo que facilita mucho la gestión y administración en GNU/Linux.
